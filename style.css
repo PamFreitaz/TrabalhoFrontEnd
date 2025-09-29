@@ -1,0 +1,221 @@
+*{
+   margin: 0;
+   /* margem - espaçamento pra fora do conteúdo */
+   padding: 0;
+   /* padding - espaçamento pra dentro do conteúdo */
+   box-sizing: border-box;
+   /* limita o conteudo dentro do meu espaço da tela */
+}
+
+/* Declaração de variáveis para facilitar a manutenção de cores */
+:root {
+    --purple-dark: #37004f;
+    --purple-medium: #6a008a;
+    --purple-light: #9a20b7;
+    --grey-dark: #bdbcbd;
+    --grey-medium: #333333;
+    --grey-light: #f4f4f4;
+}
+
+/* Estilos gerais aplicados a todo o corpo da página */
+body {
+    margin: 0; /* Remove a margem padrão do navegador */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; /* Define a fonte do texto */
+    background-color: var(--grey-dark); /* Cor de fundo da página usando uma variável */
+    color: var(--grey-light); /* Cor do texto padrão da página */
+}
+
+/* Estilos para a barra de navegação */
+.navbar-header {
+    background-color: var(--purple-dark);
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex; /* Habilita o layout flexbox */
+    justify-content: space-between; /* Alinha o conteúdo nas extremidades (logo à esquerda, links à direita) */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    width: 90%;
+    margin: 0 auto; /* Centraliza a barra de navegação na página */
+}
+
+/* Estilos para o contêiner da logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Adiciona espaço entre a imagem e o texto */
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Estilos para a lista de links da navegação */
+.nav-links {
+    list-style: none; /* Remove os marcadores de lista (bolinhas) */
+    display: flex;
+    gap: 20px; /* Adiciona espaço entre os links */
+}
+
+.nav-links a {
+    color: var(--grey-light);
+    text-decoration: none; /* Remove o sublinhado dos links */
+    font-weight: 500;
+}
+
+/* Estilos para o conteúdo principal */
+.main-content {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* Estilos para a seção de título principal */
+.hero-section {
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin: 0;
+    color: var(--grey-light);
+    
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--purple-medium);
+    margin-top: 10px;
+}
+
+/* Estilos para as seções em geral */
+.sites-section, .about-section, .newsletter-section {
+    padding-top: 50px;
+}
+.newsletter-section p {
+    font-size: 1.2rem; /* Altere para o tamanho que quiser */
+    text-align: center ;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    color: var(--purple-medium);
+    margin-bottom: 30px;
+}
+
+/* Estilos para a grade de cards */
+.cards-grid {
+    display: grid; /* Habilita o layout Grid */
+    grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas de largura igual */
+    gap: 20px; /* Adiciona espaço entre os cards */
+}
+
+.card {
+    background-color: var(--purple-light);
+    border-radius: 10px;
+    overflow: hidden; /* Garante que a imagem não "vaze" do card */
+    text-align: center;
+    transition: transform 0.3s; /* Adiciona uma transição suave para o efeito de hover */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Move o card 5px para cima quando o mouse passa por cima */
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card p {
+    padding: 15px;
+    font-size: 1rem;
+    color: var(--grey-light);
+    margin: 0;
+}
+
+/* Estilos para a seção "Sobre" */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.developer-photo {
+    width: 300px;
+    height: 200px;
+    border-radius: 50%; /* Transforma a imagem em um círculo */
+    object-fit: cover; /* Para não distorcer a imagem */
+}
+
+.about-text {
+    font-size: 1.5rem;
+    line-height: 1.6; /* Espaçamento entre as linhas */
+    color: var(--grey-light);
+}
+
+/* Estilos para o formulário de newsletter */
+.newsletter-form-container {
+    background-color: var(--purple-medium);
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 500px; /* Limita a largura máxima do formulário */
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Garante que o padding e a borda não aumentem a largura total */
+}
+
+/* Estilos para o grupo do checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--grey-light);
+}
+
+
+/* Estilos para o botão de assinar */
+.submit-button {
+    background-color: var(--purple-light);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s; /* Transição suave na mudança de cor */
+}
+
+/* Estilos para o rodapé */
+.footer {
+    background-color: var(--purple-dark);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    color: var(--grey-light);
+}
+

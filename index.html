@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet panda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="assets/pandabanho.jpg" type="image01">
+</head>
+
+<body>
+
+    <header class="navbar-header"> <!--cabeçalho-->
+        <nav class="navbar"> <!--Barra de navegação-->
+            <div class="logo-container"> <!--Conatiner da logo-->
+                <img src="assets/pandaroxo.jpg" alt="Logo Pet" class="logo">
+                <span class="logo-text">Pet Panda</span>
+            </div>
+
+            <ul class="nav-links"> <!--lista não ordenada-->
+                <li><a href="#serviços">Serviços</a></li> <!--tirar o <a, ele torna clicável direcionando pra página-->
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main class="main-content">
+
+        <section class="hero-section">
+            <h1 class="hero-title">Os melhores serviços estão aqui</h1>
+            <p class="hero-subtitle">Conheça os serviços oferecidos no Pet Panda</p>
+        </section>
+
+        <section class="sites-section" id="sites"> <!--seção que mostra os sites-->
+            <h2 class="section-title">Serviços</h2>
+
+            <!-- Container em grid para os cards -->
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="assets/banho.jpg" alt="Banho">
+                    <p>Conheça os nossos pacotes de banhos</p>
+                </div>
+                <div class="card">
+                    <img src="assets/tosa.jpg" alt="Tosa">
+                    <p>Especialidades em várias tosas</p>
+                </div>
+                <div class="card">
+                    <img src="assets/escovandodentes.jpg" alt="Esocando Dentes">
+                    <p>Escovamos os dentinhos</p>
+                </div>
+                <div class="card">
+                    <img src="assets/penteado02.jpg" alt="Penteados">
+                    <p>Vários penteados incríveis</p>
+                </div>
+                <div class="card">
+                    <img src="assets/relazamento.jpg" alt="Relaxamento">
+                    <p>Caprichamos na pelagem com relaxamentos e hidratações</p>
+                </div>
+                <div class="card">
+                    <img src="assets/massagem.webp" alt="Massagens">
+                    <p>Você sabia que cachorros adoram ganhar massagem?</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="sobre">
+
+            <h2 class="section-title">Sobre a desenvolvedora</h2>
+            <div class="about-container">
+                <img src="assets/desenvolvedora.jpeg" alt="Foto da desenvolvedora" class="developer-photo">
+                <p class="about-text">
+                    Sou estudante em análise e desenvolvimento de sistemas, cursando o último período na Gran faculdade. Estou cursando também residência em TIC no Serratec.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Seção de cadastro de newsletter -->
+        <section class="newsletter-section" id="newsletter">
+            <h2 class="section-title">Newsletter</h2>
+            <p class="newsletter-text">Se inscreva e fique por dentro das novidades!</p>
+
+            <!-- Container do formulário -->
+            <div class="newsletter-form-container">  
+                <form action="#"> <!--action="#" significa que ainda não envia para lugar nenhum-->
+                    <div class="form-group">
+                        <label for="name" class="sr-only">Nome</label>
+                        <input type="text" id="name" name="name" style="width: 100%;" placeholder="Nome">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="sr-only">Seu email</label>
+                        <input type="email" id="email" name="email" style="width: 100%;" placeholder="Seu email">
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="daily-email" name="daily-email" >
+                        <label for="daily-email">Desejo receber emails com promoções</label>
+                    </div>
+
+                    <button type="submit" class="submit-button">Assinar!</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Pet Panda, o melhor cuidado com o seu peludo</p>
+    </footer>
+</body>
+
+</html>
